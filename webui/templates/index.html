@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>INEMA AI SF StoriesForce 4.12.5</title>
+<title>ARCKHé AI AI SF StoriesForce 4.12.5</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: system-ui, sans-serif; background: #0f0f13; color: #e0e0e0; min-height: 100vh; }
@@ -59,7 +60,7 @@
     margin-top: 5px;
     line-height: 1.4;
   }
-  .hint.warn { color: #f59e0b; }
+  .hint.warn { color: #6C67BD; }
   .hint.info { color: #60a5fa; }
   .hint.muted { color: #444; font-style: italic; }
 
@@ -112,7 +113,7 @@
     margin-bottom: 16px;
     line-height: 1.5;
   }
-  .task-desc .time-est { color: #f59e0b; font-weight: 600; }
+  .task-desc .time-est { color: #6C67BD; font-weight: 600; }
 
   .divider { border: none; border-top: 1px solid #222; margin: 16px 0; }
 
@@ -741,10 +742,10 @@
     transition: all .2s; white-space: nowrap;
   }
   .nq-action-btn.run:hover      { border-color: #7c3aed; color: #a78bfa; background: #1a1040; }
-  .nq-action-btn.finalize:hover { border-color: #f59e0b; color: #fbbf24; }
+  .nq-action-btn.finalize:hover { border-color: #6C67BD; color: #AA85B1; }
   .nq-action-btn.danger:hover   { border-color: #ef4444; color: #f87171; background: #1a0808; }
-  .nq-action-btn.reset          { border-color: #b45309; color: #f59e0b; }
-  .nq-action-btn.reset:hover    { border-color: #f59e0b; color: #fbbf24; background: #1a1000; }
+  .nq-action-btn.reset          { border-color: #b45309; color: #6C67BD; }
+  .nq-action-btn.reset:hover    { border-color: #6C67BD; color: #AA85B1; background: #1a1000; }
   .nq-action-btn.danger2        { border-color: #7f1d1d; color: #f87171; }
   .nq-action-btn.danger2:hover  { border-color: #ef4444; color: #fca5a5; background: #1a0808; }
   .nq-action-btn:disabled       { opacity: 0.4; cursor: not-allowed; }
@@ -948,7 +949,7 @@
   .ep-job-label { font-size:.83rem; color:#d0d0d0; flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .ep-job-badge { font-size:.7rem; padding:2px 7px; border-radius:10px; white-space:nowrap; flex-shrink:0; }
   .ep-job-badge.idle    { background:#1e1e2e; color:#666; border:1px solid #333; }
-  .ep-job-badge.running { background:#2a1e00; color:#f59e0b; border:1px solid #7a4e00; }
+  .ep-job-badge.running { background:#2a1e00; color:#6C67BD; border:1px solid #7a4e00; }
   .ep-job-badge.done    { background:#0a2a0a; color:#6fcf6f; border:1px solid #2a5a2a; }
   .ep-job-badge.error   { background:#2a0a0a; color:#f87171; border:1px solid #5a2020; }
   .ep-job-meta { font-size:.72rem; color:#555; white-space:nowrap; flex-shrink:0; }
@@ -966,7 +967,7 @@
   .ref-chip .ref-chip-src.imagens   { background:#1a2a1a;color:#6fcf6f }
   .ref-chip .ref-chip-src.ambiente  { background:#1a2030;color:#60a5fa }
   .ref-chip .ref-chip-src.elementos { background:#2a1a30;color:#c084fc }
-  .ref-chip .ref-chip-src.projeto   { background:#2a200a;color:#fbbf24 }
+  .ref-chip .ref-chip-src.projeto   { background:#2a200a;color:#AA85B1 }
   .ref-chip .ref-chip-src.figurantes{ background:#2a1a1a;color:#f87171 }
   .ref-chip .ref-chip-src.outro     { background:#1a1a1a;color:#777 }
   .ref-chip .ref-chip-del { background:none;border:none;color:#f87171;cursor:pointer;font-size:.75rem;padding:0 2px;line-height:1;flex-shrink:0 }
@@ -1031,7 +1032,7 @@
 <body>
 
 <header>
-  <h1>INEMA AI SF <span style="color:#e0e0e0">StoriesForce</span> <span class="ver">4.<span class="feat" title="12 recursos adicionados">12</span>.<span class="fix" title="5 correções">5</span></span></h1>
+  <h1>ARCKHé AI AI SF <span style="color:#e0e0e0">StoriesForce</span> <span class="ver">4.<span class="feat" title="12 recursos adicionados">12</span>.<span class="fix" title="5 correções">5</span></span></h1>
   <span>Interface de Geração de Vídeo</span>
 </header>
 
@@ -1176,7 +1177,7 @@
             <span class="slider"></span>
           </label>
           <div>
-            <span>Low VRAM <span style="color:#f59e0b;font-size:.75rem">— obrigatório</span></span>
+            <span>Low VRAM <span style="color:#6C67BD;font-size:.75rem">— obrigatório</span></span>
             <div class="hint" style="margin-top:2px">FP8 (38 GB → 19 GB) + block offload (1 bloco por vez na GPU). Necessário para o modelo 19B.</div>
           </div>
         </div>
@@ -1976,7 +1977,7 @@ function buildNqCard(nq) {
       ? `<button class="nq-mini-btn run" onclick="event.stopPropagation();runNq(${nq.id})" title="Continuar: executar cenas idle">▶</button>`
       : '';
   const retryBtn = hasErrorJobs && nq.status !== 'running'
-    ? `<button class="nq-mini-btn" style="color:#f59e0b;border-color:#b45309" onclick="event.stopPropagation();retryNq(${nq.id})" title="Repetir do erro">↩</button>`
+    ? `<button class="nq-mini-btn" style="color:#6C67BD;border-color:#b45309" onclick="event.stopPropagation();retryNq(${nq.id})" title="Repetir do erro">↩</button>`
     : '';
   const epBadge = nq.ep_code
     ? `<span style="font-size:.65rem;font-weight:700;color:#818cf8;background:#1e1b4b;border:1px solid #3730a3;border-radius:3px;padding:1px 5px;flex-shrink:0">${nq.ep_code}</span>`
@@ -3247,7 +3248,7 @@ async function loadProjectDetail(name) {
     ['anime_gacha',    'Anime Gacha/Tech — Genshin, neon, futurista ⭐'],
     ['anime',          'Anime — Studio Ghibli, soft colors'],
     ['photorealistic', 'Photorealistic — natural lighting, sharp'],
-    ['cinematic',      'Cinematic — dramatic, teal & orange'],
+    ['carckhetic',      'Carckhetic — dramatic, teal & orange'],
     ['illustration',   'Illustration — digital art, vibrant'],
     ['3d_render',      '3D Render — PBR, octane quality'],
     ['concept_art',    'Concept Art — matte painting'],
@@ -3503,7 +3504,7 @@ async function createNewProject() {
 // -- Episódios --
 
 function buildEpisodeCard(ep, projectName) {
-  const clr = ep.running ? '#f59e0b' : ep.error ? '#ef4444'
+  const clr = ep.running ? '#6C67BD' : ep.error ? '#ef4444'
               : (ep.done === ep.total && ep.total > 0) ? '#6fcf6f' : '#888';
   const txt = ep.running ? '\u25B6 Rodando' : `${ep.done}/${ep.total} cenas`;
   const safeName     = ep.name.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
@@ -3916,7 +3917,7 @@ async function openEpisodeDetail(nqId, projectName) {
     charsHtml = `
     <div id="ep-chars-panel-${nqId}" style="border-bottom:1px solid #1a1a2a;background:#07070e">
       <div style="display:flex;align-items:center;gap:8px;padding:6px 12px;cursor:pointer;user-select:none" onclick="toggleEpCharsPanel(${nqId})">
-        <span style="font-size:.8rem;color:#f59e0b;font-weight:700">👥 Personagens &amp; Figurantes</span>
+        <span style="font-size:.8rem;color:#6C67BD;font-weight:700">👥 Personagens &amp; Figurantes</span>
         <span style="font-size:.72rem;color:#555">(${[...epChars].length} selecionado(s))</span>
         <span id="ep-chars-chevron-${nqId}" style="margin-left:auto;color:#555;font-size:.8rem">▾</span>
         <button class="nq-action-btn" style="font-size:.72rem;padding:2px 10px"
@@ -3926,7 +3927,7 @@ async function openEpisodeDetail(nqId, projectName) {
       </div>
       <div id="ep-chars-body-${nqId}" style="display:none;padding:8px 12px 12px">
         ${projImagens.length ? `
-          <div style="font-size:.68rem;color:#f59e0b;font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em">▪ Personagens</div>
+          <div style="font-size:.68rem;color:#6C67BD;font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em">▪ Personagens</div>
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px" id="ep-chars-imgs-${nqId}">${charThumbs}</div>` : ''}
         ${projFigurantes.length ? `
           <div style="font-size:.68rem;color:#fb923c;font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em">▪ Figurantes</div>
@@ -3982,11 +3983,11 @@ async function openEpisodeDetail(nqId, projectName) {
       <button class="proj-ep-btn" onclick="document.getElementById('ep-trilha-input-${nqId}').click()" title="Upload de trilha sonora para o epis\xF3dio">\uD83C\uDFB6 Trilha</button>
       <button class="proj-ep-btn run" onclick="runEpisode(${nqId},'${safeProjName}')" title="Gerar v\xEDdeos pendentes (continua de onde parou)">\u25B6 V\xEDdeos Continuar</button>
       <button class="proj-ep-btn" onclick="restartEpisodeVideos(${nqId},'${safeProjName}')" title="Reiniciar e gerar TODOS os v\xEDdeos do zero" style="border-color:#ef4444;color:#f87171">\u21BB V\xEDdeos Recriar</button>
-      <button class="proj-ep-btn" id="ep-finalize-btn-${nqId}" onclick="finalizeEpisode(${nqId})" title="Concatenar todas as cenas conclu\xEDdas em um v\xEDdeo final" style="border-color:#f59e0b;color:#fbbf24">\uD83C\uDFAC Finalizar</button>
+      <button class="proj-ep-btn" id="ep-finalize-btn-${nqId}" onclick="finalizeEpisode(${nqId})" title="Concatenar todas as cenas conclu\xEDdas em um v\xEDdeo final" style="border-color:#6C67BD;color:#AA85B1">\uD83C\uDFAC Finalizar</button>
       <span style="color:#2a2a3a;font-size:.8rem">|</span>
       <button class="proj-ep-btn" onclick="openEpisodeGallery(${nqId})" id="ep-gallery-btn-${nqId}" title="Ver assets gerados">\uD83D\uDDC2 Galeria</button>
       <button class="proj-ep-btn" onclick="openAddEpSceneForm(${nqId},'${safeProjName}')" title="Adicionar nova cena ao epis\xF3dio" style="border-color:#22c55e;color:#86efac">+ Cena</button>
-      <button class="proj-ep-btn" id="ep-recreate-btn-${nqId}" onclick="recreateEpPrompts(${nqId},'${safeProjName}',this)" title="Re-analisar toda a hist\xF3ria e refazer prompts de v\xEDdeo, \xE1udio e imagem de todas as cenas" style="border-color:#f59e0b;color:#fbbf24">\u270D Recriar Prompts</button>
+      <button class="proj-ep-btn" id="ep-recreate-btn-${nqId}" onclick="recreateEpPrompts(${nqId},'${safeProjName}',this)" title="Re-analisar toda a hist\xF3ria e refazer prompts de v\xEDdeo, \xE1udio e imagem de todas as cenas" style="border-color:#6C67BD;color:#AA85B1">\u270D Recriar Prompts</button>
       ${projImgStyle ? `<span style="margin-left:4px;font-size:.68rem;color:#666;border:1px solid #2a2a3a;border-radius:4px;padding:2px 8px;background:#111;white-space:nowrap" title="Estilo de imagem configurado no projeto">🎨 ${projImgStyle}</span>` : ''}
     </div>
     ${promptsHtml}
@@ -4212,7 +4213,7 @@ function _buildEpJobPayload(nqId, jobId, hasImgPrompt, hasAudioText, taskType) {
 const _TASK_DESC = {
   reference_to_video:     'Gera vídeo a partir de imagens de referência + prompt. Usa as "Imagens de referência" acima.',
   single_shot_extension:  'Estende um vídeo existente de 5–30s no mesmo plano. Requer "Vídeo de entrada".',
-  shot_switching_extension:'Estende com troca de plano cinematográfico (máx. 5s). Requer "Vídeo de entrada".',
+  shot_switching_extension:'Estende com troca de plano carckhetográfico (máx. 5s). Requer "Vídeo de entrada".',
   talking_avatar:         'Gera avatar falante a partir de retrato + áudio (até 200s). Requer "Imagem retrato" e "Áudio TTS".',
 };
 
@@ -5734,7 +5735,7 @@ refreshNamedQueues();
             <option value="anime_gacha">Anime Gacha/Tech — Genshin, neon, futurista ⭐</option>
             <option value="anime">Anime — Studio Ghibli, soft colors</option>
             <option value="photorealistic">Photorealistic — natural lighting, sharp</option>
-            <option value="cinematic">Cinematic — dramatic, teal & orange</option>
+            <option value="carckhetic">Carckhetic — dramatic, teal & orange</option>
             <option value="illustration">Illustration — digital art, vibrant</option>
             <option value="3d_render">3D Render — PBR, octane quality</option>
             <option value="concept_art">Concept Art — matte painting</option>
@@ -5795,7 +5796,7 @@ refreshNamedQueues();
     <!-- Step 2 footer -->
     <div class="modal-footer" id="gen-ep-step2-footer" style="display:none;gap:8px;flex-wrap:wrap;align-items:center">
       <button class="gen-ep-btn" onclick="_showGenStep(1)">&#x2190; Voltar</button>
-      <button class="gen-ep-btn" onclick="resetGenEpisodeModal()" title="Descartar cenas geradas e recomeçar do passo 1" style="color:#f59e0b;border-color:#b45309">&#x21BA; Nova gera&#x00E7;&#x00E3;o</button>
+      <button class="gen-ep-btn" onclick="resetGenEpisodeModal()" title="Descartar cenas geradas e recomeçar do passo 1" style="color:#6C67BD;border-color:#b45309">&#x21BA; Nova gera&#x00E7;&#x00E3;o</button>
       <div style="flex:1"></div>
       <button class="gen-ep-btn primary" onclick="createEpisodeFromGen()">Criar Fila &#x25BA;</button>
     </div>
@@ -5822,7 +5823,7 @@ refreshNamedQueues();
       <textarea id="sys-prompt-ta" class="proj-config-input" style="flex:1;min-height:420px;font-size:.78rem;font-family:monospace;line-height:1.6;resize:vertical"></textarea>
     </div>
     <div class="modal-footer" style="display:flex;gap:8px">
-      <button class="gen-ep-btn" onclick="resetSysPrompt()" style="color:#f59e0b;border-color:#b45309">↺ Restaurar padrão</button>
+      <button class="gen-ep-btn" onclick="resetSysPrompt()" style="color:#6C67BD;border-color:#b45309">↺ Restaurar padrão</button>
       <div style="flex:1"></div>
       <button class="gen-ep-btn" onclick="closeSysPromptModal()">Cancelar</button>
       <button class="gen-ep-btn primary" onclick="saveSysPrompt()">💾 Salvar</button>
