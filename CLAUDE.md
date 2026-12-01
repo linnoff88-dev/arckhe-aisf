@@ -90,7 +90,7 @@ Output is saved to `result/<task_type>/<seed>_<timestamp>.mp4`.
 
 ## Projeto / Repositório
 
-- **Nome do projeto:** ARCKHé AI AI SF StoriesForce
+- **Nome do projeto:** ARCKHÉ AI AI SF StoriesForce
 - **Repositório:** git@github.com:linnoff88-dev/aisf.git  (remote `personal`)
 - Remote `origin` mantém o upstream original SkyworkAI/SkyReels-V3 (não fazer push para origin)
 
@@ -98,7 +98,7 @@ Output is saved to `result/<task_type>/<seed>_<timestamp>.mp4`.
 
 A versão aparece em **dois lugares** em `webui/templates/index.html` e deve estar sempre sincronizada:
 
-1. `<title>ARCKHé AI AI SF StoriesForce X.Y.Z</title>` (linha ~6)
+1. `<title>ARCKHÉ AI AI SF StoriesForce X.Y.Z</title>` (linha ~6)
 2. `<h1>` no header: `4.<span class="feat" title="Y recursos">Y</span>.<span class="fix" title="Z correções">Z</span>`
 
 **Formato:** `4.FEAT.FIX`

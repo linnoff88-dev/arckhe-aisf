@@ -1,4 +1,4 @@
-# ARCKHé AI SkyReels V3 — Changelog da Web UI
+# ARCKHÉ AI SkyReels V3 — Changelog da Web UI
 
 Convenção de versão: **Major.Recursos.Correções**
 - **Major** = versão principal do projeto (fixo em 3)
