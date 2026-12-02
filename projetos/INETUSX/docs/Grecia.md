@@ -1,1 +1,1 @@
-conte a historia da grecia antiga que legados temos
+quero uma historia da grecia , contando o legado q deixaram em 10 cenas
