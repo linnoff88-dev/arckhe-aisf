@@ -3100,7 +3100,7 @@ def generate_episode_prompts(name):
         f'{{\n'
         f'  "label": "Cena 01 — Título curto",\n'
         f'  "task_type": "{task_type}",\n'
-        f'  "prompt": "Carckhetic video description in English — camera movement, lighting, characters, action...",\n'
+        f'  "prompt": "Cinematic video description in English — camera movement, lighting, characters, action...",\n'
         f'  "image_prompt": "Flux/fal.ai image prompt in English — characters, environment, art style, colors...",\n'
         f'  "audio_text": "Narração ou diálogos em português para esta cena (ou string vazia se silenciosa)",\n'
         f'  "voice_id": "ElevenLabs voice_id do personagem que fala nesta cena (extraia dos docs do projeto; vazio se narração genérica)",\n'
@@ -3343,7 +3343,7 @@ KIE_STYLES: dict = {
     "anime":          ("An anime-style illustration of",    "Studio Ghibli inspired, soft colors, detailed backgrounds, expressive characters."),
     "anime_gacha":    ("A vibrant anime gacha-game style illustration of", "Genshin Impact inspired, cel-shaded characters, futuristic sci-fi setting, neon accents, detailed tech outfits, glowing energy effects, bokeh pixel background, expressive faces, dynamic pose, vibrant colors, high quality digital art."),
     "photorealistic": ("A photorealistic",                  "Captured with professional camera equipment, natural lighting, sharp details, high dynamic range."),
-    "carckhetic":      ("A carckhetic film still of",         "Dramatic lighting, shallow depth of field, anamorphic lens flare, color graded in teal and orange."),
+    "cinematic":      ("A cinematic film still of",         "Dramatic lighting, shallow depth of field, anamorphic lens flare, color graded in teal and orange."),
     "illustration":   ("A beautiful illustration of",       "Digital art style, vibrant colors, clean lines, professional quality illustration."),
     "3d_render":      ("A high-quality 3D render of",       "Studio lighting, PBR materials, octane render quality, smooth surfaces, ambient occlusion."),
     "concept_art":    ("Professional concept art of",       "Industry-standard quality, dynamic composition, atmospheric perspective, matte painting techniques."),
